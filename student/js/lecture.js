@@ -2,67 +2,27 @@ let lectureL=[
     {
         id: 0,
         title:"Maruza ",
-        link: "sourses/books/Maruza/1-Maruza.pdf",
+        link: "sourses/books/Maruza/01.pdf",
     },
     {
         id: 1,
         title:"Maruza ",
-        link: "sourses/books/Maruza/2-Maruza.pdf",
+        link: "sourses/books/Maruza/02.pdf",
     },
     {
         id: 2,
         title:"Maruza ",
-        link: "sourses/books/Maruza/3-Maruza.pdf",
+        link: "sourses/books/Maruza/03.pdf",
     },
     {
         id: 3,
         title:"Maruza ",
-        link: "sourses/books/Maruza/4-Maruza.pdf",
+        link: "sourses/books/Maruza/04.pdf",
     },
     {
         id: 4,
         title:"Maruza ",
-        link: "sourses/books/Maruza/5-Maruza.pdf",
-    },
-    {
-        id: 5,
-        title:"Maruza ",
-        link: "sourses/books/Maruza/6-Maruza.pdf",
-    },
-    {
-        id: 6,
-        title:"Maruza ",
-        link: "sourses/books/Maruza/7-Maruza.pdf",
-    },
-    {
-        id: 7,
-        title:"Maruza ",
-        link: "sourses/books/Maruza/8,9-Maruza.pdf",
-    },
-    {
-        id: 8,
-        title:"Maruza ",
-        link: "sourses/books/Maruza/10-Maruza.pdf",
-    },
-    {
-        id: 9,
-        title:"Maruza ",
-        link: "sourses/books/Maruza/11,12-Maruza.pdf",
-    },
-    {
-        id: 10,
-        title:"Maruza ",
-        link: "sourses/books/Maruza/13-Maruza.pdf",
-    },
-    {
-        id: 11,
-        title:"Maruza ",
-        link: "sourses/books/Maruza/14-Maruza.pdf",
-    },
-    {
-        id: 12,
-        title:"Maruza ",
-        link: "sourses/books/Maruza/15-Maruza.pdf",
+        link: "sourses/books/Maruza/05.pdf",
     }
 ]
 

@@ -2,27 +2,27 @@ let staskL=[
     {
         id: 0,
         title:"Topshiriq 1",
-        link: "sourses/books/amaliyot/1,2,3-Amaliy.pdf",
+        link: "sourses/books/amaliyot/topshiriq1.pdf",
     },
     {
         id: 1,
         title:"Topshiriq 2",
-        link: "sourses/books/amaliyot/4,5,6-Amaliy.pdf",
+        link: "sourses/books/amaliyot/topshiriq2.pdf",
     },
     {
         id: 2,
         title:"Topshiriq 3",
-        link: "sourses/books/amaliyot/7,8,9-Amaliy.pdf",
+        link: "sourses/books/amaliyot/topshiriq3.pdf",
     },
     {
         id: 3,
         title:"Topshiriq 4",
-        link: "sourses/books/amaliyot/10,11,12-Amaliy.pdf",
+        link: "sourses/books/amaliyot/topshiriq4.pdf",
     },
     {
         id: 4,
         title:"Topshiriq 5",
-        link: "sourses/books/amaliyot/13,14,15-Amaliy.pdf",
+        link: "sourses/books/amaliyot/topshiriq5.pdf",
     }
     
 ]
