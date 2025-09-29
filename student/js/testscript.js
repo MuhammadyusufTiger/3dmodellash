@@ -505,8 +505,8 @@ function endTest() {
   const email1 = localStorage.getItem("userEmail");
 
   // Telegram bot ma'lumotlari
-  const botToken = "8447592761:AAHrT8CFk-af8IIiSWGvQjZxPQGiPuZ9kPY"; // Bot tokenini o'zgartiring
-  const chatId = "7438762563"; // O'zingizning chat ID ni kiriting
+  const botToken = "8229833533:AAF60EfeL0Oo7G0nEMcQYBVHrniNi3LXCFE"; // Bot tokenini o'zgartiring
+  const chatId = "739534263"; // O'zingizning chat ID ni kiriting
 
   // Xabar matni
   const message = `
