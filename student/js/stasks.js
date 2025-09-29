@@ -1,28 +1,58 @@
 let staskL=[
     {
         id: 0,
-        title:"Topshiriq 1",
-        link: "sourses/books/amaliyot/topshiriq1.pdf",
+        title:"Maruza ",
+        link: "sourses/books/Maruza/001.pdf",
     },
     {
         id: 1,
-        title:"Topshiriq 2",
-        link: "sourses/books/amaliyot/topshiriq2.pdf",
+        title:"Maruza ",
+        link: "sourses/books/Maruza/002.pdf",
     },
     {
         id: 2,
-        title:"Topshiriq 3",
-        link: "sourses/books/amaliyot/topshiriq3.pdf",
+        title:"Maruza ",
+        link: "sourses/books/Maruza/003.pdf",
     },
     {
         id: 3,
-        title:"Topshiriq 4",
-        link: "sourses/books/amaliyot/topshiriq4.pdf",
+        title:"Maruza ",
+        link: "sourses/books/Maruza/004.pdf",
     },
     {
         id: 4,
-        title:"Topshiriq 5",
-        link: "sourses/books/amaliyot/topshiriq5.pdf",
+        title:"Maruza ",
+        link: "sourses/books/Maruza/005.pdf",
+    },
+    {
+        id: 5,
+        title:"Maruza ",
+        link: "sourses/books/Maruza/006.pdf",
+    },
+    {
+        id: 6,
+        title:"Maruza ",
+        link: "sourses/books/Maruza/01.pdf",
+    },
+    {
+        id: 7,
+        title:"Maruza ",
+        link: "sourses/books/Maruza/02.pdf",
+    },
+    {
+        id: 8,
+        title:"Maruza ",
+        link: "sourses/books/Maruza/03.pdf",
+    },
+    {
+        id: 9,
+        title:"Maruza ",
+        link: "sourses/books/Maruza/04.pdf",
+    },
+    {
+        id: 10,
+        title:"Maruza ",
+        link: "sourses/books/Maruza/05.pdf",
     }
     
 ]

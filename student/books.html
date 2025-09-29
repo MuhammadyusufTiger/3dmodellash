@@ -138,9 +138,33 @@
           font-size: 2.5rem;
           color: #4e73df;
           margin-top: 20px;
+        } 
+        .btn-custom {
+        display: inline-block;
+        background-color: #007bff; /* Asosiy rang */
+        color: white;
+        padding: 10px 20px; /* Yostiqni kengaytirish */
+        font-size: 16px;
+        font-weight: bold;
+        border: none;
+        border-radius: 50px; /* Burchaklarni yumshatish */
+        text-align: center;
+        cursor: pointer;
+        transition: all 0.3s ease; /* Tez o'zgarish effekti */
+        width: 100%;
         }
-      
-      </style>
+
+        .btn-custom:hover {
+            background-color: #0056b3; /* Hover holatida rang o'zgaradi */
+            transform: scale(1.05); /* Kichik kattalashuv */
+        }
+
+        .btn-link {
+            text-decoration: none; /* Linkni chizilgan qilmaslik */
+            color: white; /* Yozuvning rangi */
+            display: block; /* To'liq maydonni qamrab olish */
+        }
+    </style>
       
 
 </head>
@@ -349,6 +373,13 @@
                       </div>
                     </div>
                   </div>
+                </div>
+                <div class="row">
+                    <div class="col-2 offset-5">
+                        <button class="btn-custom">
+                            <a href="studentindex.html" class="btn-link">Orqaga</a>
+                        </button>
+                    </div>
                 </div>
               </div>
               

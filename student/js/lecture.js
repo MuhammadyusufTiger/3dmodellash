@@ -2,25 +2,55 @@ let lectureL=[
     {
         id: 0,
         title:"Maruza ",
-        link: "sourses/books/Maruza/01.pdf",
+        link: "sourses/books/Maruza/001.pdf",
     },
     {
         id: 1,
         title:"Maruza ",
-        link: "sourses/books/Maruza/02.pdf",
+        link: "sourses/books/Maruza/002.pdf",
     },
     {
         id: 2,
         title:"Maruza ",
-        link: "sourses/books/Maruza/03.pdf",
+        link: "sourses/books/Maruza/003.pdf",
     },
     {
         id: 3,
         title:"Maruza ",
-        link: "sourses/books/Maruza/04.pdf",
+        link: "sourses/books/Maruza/004.pdf",
     },
     {
         id: 4,
+        title:"Maruza ",
+        link: "sourses/books/Maruza/005.pdf",
+    },
+    {
+        id: 5,
+        title:"Maruza ",
+        link: "sourses/books/Maruza/006.pdf",
+    },
+    {
+        id: 6,
+        title:"Maruza ",
+        link: "sourses/books/Maruza/01.pdf",
+    },
+    {
+        id: 7,
+        title:"Maruza ",
+        link: "sourses/books/Maruza/02.pdf",
+    },
+    {
+        id: 8,
+        title:"Maruza ",
+        link: "sourses/books/Maruza/03.pdf",
+    },
+    {
+        id: 9,
+        title:"Maruza ",
+        link: "sourses/books/Maruza/04.pdf",
+    },
+    {
+        id: 10,
         title:"Maruza ",
         link: "sourses/books/Maruza/05.pdf",
     }
